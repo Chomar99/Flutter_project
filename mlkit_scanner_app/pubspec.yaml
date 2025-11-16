@@ -1,0 +1,60 @@
+name: mlkit_scanner_app
+description: Application de scan de documents et codes-barres avec ML Kit
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # ML Kit Services
+  google_mlkit_barcode_scanning: ^0.10.0
+  google_mlkit_document_scanner: ^0.2.0
+  
+  # Gestion d'état
+  provider: ^6.1.1
+  
+  # Stockage local
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  
+  # Permissions
+  permission_handler: ^11.1.0
+  
+  # Image & Caméra
+  image_picker: ^1.0.5
+  camera: ^0.10.5+5
+  
+  # Notifications
+  # Bump to a newer version to avoid Android Java compilation issues
+  # (older 16.x had ambiguity with BigPictureStyle.bigLargeIcon(null)).
+  flutter_local_notifications: ^19.5.0
+  
+  # Internationalisation
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  
+  # UI & Animations
+  flutter_svg: ^2.0.9
+  lottie: ^2.7.0
+  
+  # Utilitaires
+  url_launcher: ^6.2.2
+  share_plus: ^7.2.1
+  audioplayers: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/sounds/
+    - assets/animations/
